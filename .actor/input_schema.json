@@ -1,0 +1,14 @@
+{
+    "title": "Site Email Finder input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "domain": {
+            "title": "Company domain",
+            "type": "string",
+            "description": "A bare domain, e.g. \"acme.com\" (not a full URL). The Actor checks the homepage and a handful of likely contact/about pages on this domain for a published email address.",
+            "editor": "textfield"
+        }
+    },
+    "required": ["domain"]
+}

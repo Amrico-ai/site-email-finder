@@ -1,0 +1,12 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Site Email Finder Output",
+    "description": "The published email found on the domain's own website, if any, and where it was found.",
+    "properties": {
+        "results": {
+            "title": "Result",
+            "type": "string",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        }
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "actorSpecification": 1,
+    "name": "site-email-finder",
+    "title": "Site Email Finder",
+    "description": "Give it a company domain and it checks the business's own website (homepage + a handful of likely contact/about pages) for a real published email address - no guessing, no paid lookups. Built as a single, unambiguous tool call for an AI agent.",
+    "version": "0.1",
+    "buildTag": "latest",
+    "defaultMemoryMbytes": 256,
+    "minMemoryMbytes": 128,
+    "maxMemoryMbytes": 1024,
+    "dockerfile": "../Dockerfile",
+    "input": "./input_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "output": "./output_schema.json"
+}
